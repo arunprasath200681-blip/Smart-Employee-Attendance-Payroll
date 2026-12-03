@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "WebContent/WEB-INF/classes",
+    "java.project.referencedLibraries": [
+        "tomcat/lib/*.jar",
+        "tomcat/bin/bootstrap.jar",
+        "tomcat/bin/tomcat-juli.jar",
+        "WebContent/WEB-INF/lib/*.jar"
+    ]
+}

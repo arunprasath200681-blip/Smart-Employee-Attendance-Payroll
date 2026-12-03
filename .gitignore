@@ -1,0 +1,13 @@
+# Compiled Java classes
+WebContent/WEB-INF/classes/
+*.class
+
+# Bundled Apache Tomcat server
+tomcat/
+
+# Local database credentials (use db.properties.example as template)
+src/db.properties
+
+# OS / IDE temp files
+.DS_Store
+Thumbs.db
